@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(echo \"npm: $\\(npm -v 2>/dev/null\\)\")",
+      "Bash(pip3 --version)",
+      "Bash(echo \"pip: $\\(pip3 --version 2>/dev/null\\)\")",
+      "Bash(python3 -c \"import venv; print\\('venv ok'\\)\")"
+    ]
+  }
+}

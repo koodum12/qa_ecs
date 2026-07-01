@@ -1,0 +1,19 @@
+{
+  "": {
+    "dependencies": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/ECRenumber.d",
+    "object": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/ECRenumber.o",
+    "swift-dependencies": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/primary.swiftdeps"
+  },
+  "/Users/koodum/Desktop/project/ecs/ECRenumber/Sources/ECRenumber/XLSXImageInserter.swift": {
+    "object": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/XLSXImageInserter.swift.o",
+    "swiftmodule": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/XLSXImageInserter~partial.swiftmodule",
+    "swift-dependencies": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/XLSXImageInserter.swiftdeps",
+    "diagnostics": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/XLSXImageInserter.dia"
+  },
+  "/Users/koodum/Desktop/project/ecs/ECRenumber/Sources/ECRenumber/main.swift": {
+    "object": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/main.swift.o",
+    "swiftmodule": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/main.swiftdeps",
+    "diagnostics": "/Users/koodum/Desktop/project/ecs/ECRenumber/.build/arm64-apple-macosx/release/ECRenumber.build/main.dia"
+  }
+}
